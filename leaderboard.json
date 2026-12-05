@@ -10,32 +10,46 @@
   },
   {
     "name": "MacrosAbuser",
-    "elo": 1092,
-    "wins": 20,
+    "elo": 1128,
+    "wins": 23,
     "losses": 21,
-    "tier": "LT4",
-    "rating": 27,
+    "tier": "HT4",
+    "rating": 37,
     "kits": {
       "sword": {
-        "elo": 1092,
-        "wins": 20,
+        "elo": 1128,
+        "wins": 23,
         "losses": 21,
         "tier": "LT4",
-        "rating": 28
+        "rating": 31
+      },
+      "axe": {
+        "elo": 991,
+        "wins": 0,
+        "losses": 1,
+        "tier": "LT5",
+        "rating": 8
       },
       "uhc": {
-        "elo": 1000,
-        "wins": 1,
+        "elo": 1024,
+        "wins": 3,
         "losses": 0,
         "tier": "LT5",
-        "rating": 9
+        "rating": 12
       },
       "nether": {
-        "elo": 1006,
-        "wins": 1,
+        "elo": 1024,
+        "wins": 2,
         "losses": 0,
         "tier": "LT5",
-        "rating": 10
+        "rating": 11
+      },
+      "diapot": {
+        "elo": 1065,
+        "wins": 3,
+        "losses": 0,
+        "tier": "HT5",
+        "rating": 16
       },
       "crystal": {
         "elo": 1041,
@@ -59,11 +73,18 @@
         "rating": 11
       },
       "spearmace": {
-        "elo": 1030,
-        "wins": 120,
-        "losses": 75,
-        "tier": "HT5",
-        "rating": 23
+        "elo": 1148,
+        "wins": 166,
+        "losses": 77,
+        "tier": "LT4",
+        "rating": 34
+      },
+      "smp": {
+        "elo": 1051,
+        "wins": 2,
+        "losses": 0,
+        "tier": "LT5",
+        "rating": 14
       }
     }
   },
